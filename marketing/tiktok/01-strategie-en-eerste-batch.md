@@ -70,3 +70,9 @@ Alle video's 9:16, 15–25 sec, tekst-op-scherm in het Nederlands, ondertiteling
 
 KPI's per video: 3-sec hook rate, gemiddelde kijktijd, voltooiingspercentage, saves, shares, profielbezoeken, linkklikken.
 Regel: video met >40% 3-sec hook rate en >25% voltooiing → 2 varianten maken met een nieuwe hook. Onder 20% hook rate → hook vervangen, body behouden.
+
+## 6. Productielog
+
+| Datum | Video | Tool | Bestand | Status |
+|---|---|---|---|---|
+| 2026-12-02 | V1 hero-shot (jachthaven, gouden armbanden, golden hour) | Gemini (Nano Banana Pro keyframe → Gemini Omni 1.2, 10s, 9:16, met audio) | `videos/v1-riviera-december-hero.mp4` | Gegenereerd, nog niet gepost. Nog nodig: regen-opening (0–2s) + tekst-overlays + logo-eindframe |
