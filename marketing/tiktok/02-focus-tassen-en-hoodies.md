@@ -66,3 +66,9 @@ Cannes · Antibes · Ibiza · Miami (roze / blauw-grijs) · Milano · Manhattan 
 - **Tool:** Gemini (Nano Banana Pro voor keyframes met de echte productfoto's als referentie, Gemini Omni 1.2 voor animatie met audio), via Runway.
 - **Productfoto-bron:** `mondeamie.com/products.json` (cdn.shopify.com). Zo komen kleur, print en vorm van tas en hoodie overeen met wat de klant ontvangt.
 - **Kosten per clip:** ±20 credits keyframe + ±70 credits video (10 sec, 720p) ≈ 90 credits.
+
+## 5. Productielog
+
+| Datum | Video | Bestand | Status |
+|---|---|---|---|
+| 2026-12-02 | H1: Cannes Hoodie + Milano Large oranje, haven Saint-Tropez | `videos/h1-cannes-hoodie-milano-bag-FINAL.mp4` (met tekst) · `videos/h1-cannes-hoodie-milano-bag.mp4` (clean) | Klaar om te posten. Caption en hashtags: zie H1 hierboven. Tip: in de TikTok-app een trending sound eronder leggen |
