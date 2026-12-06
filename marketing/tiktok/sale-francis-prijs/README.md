@@ -2,13 +2,13 @@
 
 ## Prijsvergelijking (webshops, 6 dec 2026)
 
-| MONDE AMIE | Nu | Francis-tegenhanger | Francis | Sale (€10 onder Francis) | Korting |
-|---|---|---|---|---|---|
-| Milano Large (40×28×16) | €94,99 | It girl bag | €99,95 | **€89,95** | −5% |
-| Milano Small (31×23×14) | €84,99 | Mini it girl bag | €69,95 | **€59,95** | −29% |
-| Stockholm suède | €80 | Mini muse bag suède | €79,95 | **€69,95** | −13% |
+| MONDE AMIE | Nu | Vergelijkbare tas concurrent | Sale (€10 onder concurrent) | Korting |
+|---|---|---|---|---|
+| Milano Large (40×28×16) | €94,99 | €99,95 | **€89,95** | −5% |
+| Milano Small (31×23×14) | €84,99 | €69,95 | **€59,95** | −29% |
+| Stockholm suède | €80 | €79,95 | **€69,95** | −13% |
 
-Strategie: **elke tas precies €10 onder de Francis-tegenhanger.** De Milano Large gaat daarvoor maar €5 omlaag (hij was al goedkoper). De Milano Small gaat €25 omlaag, want hij was €15 duurder dan de Mini it girl bag.
+Strategie: **elke tas precies €10 onder de Francis-tegenhanger.** De Milano Large gaat daarvoor maar €5 omlaag (hij was al goedkoper). De Milano Small gaat €25 omlaag, want hij was €15 duurder dan de vergelijkbare mini van de concurrent.
 
 De prijzen staan bovenin `build_v6.py` (scratchpad) in `PRICE`. Ze zijn makkelijk aan te passen als je andere bedragen kiest.
 
@@ -16,7 +16,7 @@ De prijzen staan bovenin `build_v6.py` (scratchpad) in `PRICE`. Ze zijn makkelij
 
 1. **Zet de prijzen eerst in Shopify.** Gebruik bij elke variant "Vergelijkingsprijs" = de oude prijs. De TikTok moet kloppen met de webshop.
 2. **Regels voor de van-prijs (Omnibus, NL).** De doorgestreepte prijs moet de laagste prijs van de afgelopen 30 dagen zijn. €94,99, €84,99 en €80 stonden er al zo, dus dat klopt.
-3. **Noem Francis niet in de video of caption.** Vergelijkende reclame mag alleen met objectieve, controleerbare vergelijking van vergelijkbare producten. Dat is risicovol en geeft hun account gratis aandacht. Laat de prijs het werk doen; hun publiek herkent de look zelf.
+3. **Gebruik alleen MONDE AMIE-namen** (Milano, Stockholm, Dubaï, Bangkok). Geen namen of productnamen van Francis in video, slides of caption. Vergelijkende reclame mag alleen met objectieve, controleerbare vergelijking van vergelijkbare producten. Dat is risicovol en geeft hun account gratis aandacht. Laat de prijs het werk doen; hun publiek herkent de look zelf.
 4. **Zet een einddatum.** Bijvoorbeeld "sale t/m zondag" of "tot de kerst". Urgentie verkoopt, en een permanente prijsdaling haalt de waarde van "echt Italiaans leer, made in Florence" onderuit. Na de sale kan de prijs terug.
 5. **Check je marge.** Inkoop, verzending en retouren moeten bij €59,95 nog uit kunnen.
 
@@ -24,8 +24,8 @@ De prijzen staan bovenin `build_v6.py` (scratchpad) in `PRICE`. Ze zijn makkelij
 
 | | Slideshow | Slides | Caption |
 |---|---|---|---|
-| **M** | SALE: Milano bag in 5 stadskleuren, met prijslabel €94,99 → €89,95 | 7 | `SALE🩷 De Milano bag nu €89,95. Made in Florence, echt Italiaans leer. Shop online⭐️ #mondeamie #milanobag #sale #itbag #bagtok` |
-| **N** | POV: je vindt een echt Italiaans leren it bag… en hij is in de sale 😳 | 5 | `POV: echt Italiaans leer voor €89,95🤌 Shop online voor het op is⭐️ #mondeamie #itbag #sale` |
+| **M** | SALE: Milano bag in 5 stadskleuren, met prijslabel €94,99 → €89,95 | 7 | `SALE🩷 De Milano bag nu €89,95. Made in Florence, echt Italiaans leer. Shop online⭐️ #mondeamie #milanobag #sale #bagtok` |
+| **N** | POV: je vindt de Milano bag in echt Italiaans leer… en hij is in de sale 😳 | 5 | `POV: de Milano bag in echt Italiaans leer voor €89,95🤌 Shop online voor het op is⭐️ #mondeamie #milanobag #sale` |
 | **O** | MINI: mini Milano bags €84,99 → €59,95 | 6 | `Mini Milano bags nu €59,95🤌 Shop online⭐️ #mondeamie #minibag #sale` |
 | **P** | SALE: winter in Stockholm, suède €80 → €69,95 | 6 | `Winter sale❄️ Stockholm bag nu €69,95. 100% Italiaans suède #mondeamie #schooltas #suedebag #sale` |
 
