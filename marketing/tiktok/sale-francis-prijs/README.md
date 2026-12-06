@@ -32,3 +32,17 @@ De prijzen staan bovenin `build_v6.py` (scratchpad) in `PRICE`. Ze zijn makkelij
 **Advies volgorde:** begin met **N** (POV-hook, werkt het best voor bereik), dan **O** (grootste prijsvoordeel tegenover Francis), dan M en P. Post dagelijks, zoals Francis.
 
 **Let op bij M en N:** €94,99 → €89,95 is maar 5% korting. Dat voelt op TikTok klein, dus zet daar de prijs centraal ("echt Italiaans leer voor €89,95") en niet het woord SALE. De mini voor €59,95 (−29%) is je sterkste sale-video.
+
+## Ronde 3: zelfde stijl als M v2 (voor feedback van de head designer)
+
+Reviewpagina met alle slideshows om te swipen: https://claude.ai/artifact/4yRLtuHr6vcS69B4m85P74 (privé tot je hem deelt)
+
+| | Slideshow | Slides |
+|---|---|---|
+| **M** | Milano bag sale €89,95 (stadskaarten) | 9 |
+| **O** | Mini Milano sale €59,95: Saint-Tropez, Sicilia, Riviera, Milano, Firenze, Paris | 9 |
+| **P** | Stockholm winter sale €69,95: Gamla Stan, Södermalm, Djurgården, Östermalm | 9 |
+| **Q** | Large of mini? Beide formaten per kleur met maten en twee prijslabels | 7 |
+| **R** | 4 hook-varianten voor slide 1: prijs, POV, 12 steden, made in Florence | 4 |
+
+`N-pov-milano-bag` is nog in de oude stijl; R bevat de POV-hook in de nieuwe stijl.
