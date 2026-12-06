@@ -39,10 +39,12 @@ Reviewpagina met alle slideshows om te swipen: https://claude.ai/artifact/4yRLtu
 
 | | Slideshow | Slides |
 |---|---|---|
-| **M** | Milano bag sale €89,95 (stadskaarten) | 9 |
+| **M** | Milano bag sale €89,95: Saint-Tropez, Riviera, Sicilia, Milano, Firenze, Paris | 10 |
 | **O** | Mini Milano sale €59,95: Saint-Tropez, Sicilia, Riviera, Milano, Firenze, Paris | 9 |
 | **P** | Stockholm winter sale €69,95: Gamla Stan, Södermalm, Djurgården, Östermalm | 9 |
 | **Q** | Large of mini? Beide formaten per kleur met maten en twee prijslabels | 7 |
 | **R** | 4 hook-varianten voor slide 1: prijs, POV, 12 steden, made in Florence | 4 |
 
 `N-pov-milano-bag` is nog in de oude stijl; R bevat de POV-hook in de nieuwe stijl.
+
+**Productfoto's:** alle stadskaarten gebruiken nu alleen packshots uit één studioshoot (schuin van voren). Milano: fuchsia, lichtblauw, pistache, espresso, beige, zwart. Elke tas staat even groot op dezelfde onderlijn. Oranje, bordeaux, navy en grijs komen uit een andere shoot (recht van voren) en staan daarom niet op de kaarten. Stockholm: alle 6 packshots recht van voren, de kledinghanger is er op dezelfde manier afgesneden.
