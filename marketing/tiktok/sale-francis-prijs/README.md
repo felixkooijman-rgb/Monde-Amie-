@@ -24,7 +24,7 @@ De prijzen staan bovenin `build_v6.py` (scratchpad) in `PRICE`. Ze zijn makkelij
 
 | | Slideshow | Slides | Caption |
 |---|---|---|---|
-| **M** | SALE: Milano bag in 5 stadskleuren, met prijslabel €94,99 → €89,95 | 7 | `SALE🩷 De Milano bag nu €89,95. Made in Florence, echt Italiaans leer. Shop online⭐️ #mondeamie #milanobag #sale #bagtok` |
+| **M** (v2) | Hook €89,95 op de bank met alle kleuren → 5 stadskaarten (pastel in de tas-kleur, stadsnaam groot, schuin prijslabel) → bordeaux in het echt → "welke stad kies jij? 👇" + shop online | 9 | `De Milano bag nu €89,95🩷 Made in Florence, echt Italiaans leer. Welke stad kies jij?👇 #mondeamie #milanobag #sale #bagtok` |
 | **N** | POV: je vindt de Milano bag in echt Italiaans leer… en hij is in de sale 😳 | 5 | `POV: de Milano bag in echt Italiaans leer voor €89,95🤌 Shop online voor het op is⭐️ #mondeamie #milanobag #sale` |
 | **O** | MINI: mini Milano bags €84,99 → €59,95 | 6 | `Mini Milano bags nu €59,95🤌 Shop online⭐️ #mondeamie #minibag #sale` |
 | **P** | SALE: winter in Stockholm, suède €80 → €69,95 | 6 | `Winter sale❄️ Stockholm bag nu €69,95. 100% Italiaans suède #mondeamie #schooltas #suedebag #sale` |
