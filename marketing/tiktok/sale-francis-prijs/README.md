@@ -48,3 +48,14 @@ Reviewpagina met alle slideshows om te swipen: https://claude.ai/artifact/4yRLtu
 `N-pov-milano-bag` is nog in de oude stijl; R bevat de POV-hook in de nieuwe stijl.
 
 **Productfoto's:** alle stadskaarten gebruiken nu alleen packshots uit één studioshoot (schuin van voren). Milano: fuchsia, lichtblauw, pistache, espresso, beige, zwart. Elke tas staat even groot op dezelfde onderlijn. Oranje, bordeaux, navy en grijs komen uit een andere shoot (recht van voren) en staan daarom niet op de kaarten. Stockholm: alle 6 packshots recht van voren, de kledinghanger is er op dezelfde manier afgesneden.
+
+## Sale live in Shopify (6 dec 2026)
+
+28 producten aangepast; de oude prijs staat als vergelijkingsprijs (doorgestreept):
+- Milano Large, 12 kleuren: €94,99 → €89,95
+- Milano Small, 9 kleuren (incl. Dark Blue & Suede): €84,99 → €59,95
+- Stockholm Bag, 7 kleuren: €80,00 → €69,95
+
+Ongewijzigd: gearchiveerde Milano's, "STOCKHOLM" (€14,99), hoodies, Dubaï, Bangkok.
+
+**Terugzetten na de sale:** price = de vergelijkingsprijs en compareAtPrice leeg, voor dezelfde 28 varianten.
