@@ -41,7 +41,7 @@ Reviewpagina met alle slideshows om te swipen: https://claude.ai/artifact/4yRLtu
 |---|---|---|
 | **M** | Milano bag sale €89,95: Saint-Tropez, Riviera, Sicilia, Milano, Firenze, Paris | 10 |
 | **O** | Mini Milano sale €59,95: Saint-Tropez, Sicilia, Riviera, Milano, Firenze, Paris | 9 |
-| **P** | Stockholm winter sale €69,95: Gamla Stan, Södermalm, Djurgården, Östermalm | 9 |
+| **P** | Stockholm winter sale €69,95: hook "SALE winter in stockholm" (AI-foto), dan Gamla Stan, Södermalm, Djurgården, Östermalm, Stockholm, Norrmalm | 10 |
 | **Q** | Large of mini? Beide formaten per kleur met maten en twee prijslabels | 7 |
 | **R** | 4 hook-varianten voor slide 1: prijs, POV, 12 steden, made in Florence | 4 |
 
